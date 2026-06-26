@@ -1,0 +1,482 @@
+================================================================================
+9BOX — PLATEFORME DE RECRUTEMENT COMMERCIAL & MARKETING
+Description complète des pages, composants et fonctionnalités
+================================================================================
+
+
+────────────────────────────────────────────────────────────────────────────────
+PARTIE 1 — SITE PUBLIC (accessible à tous les visiteurs)
+────────────────────────────────────────────────────────────────────────────────
+
+PAGE D'ACCUEIL
+──────────────
+
+La page d'accueil est une page unique à défilement vertical composée des
+sections suivantes, dans cet ordre :
+
+
+1. BARRE DE NAVIGATION (fixe en haut de page)
+   - Logo 9BOX avec signature "HIRE SMART !"
+   - Liens de navigation : Notre Approche, Postes Ouverts, Pourquoi Nous,
+     Secteurs, Contact
+   - Bouton "Besoin de talents ?" (ouvre un formulaire de demande de
+     recrutement)
+   - Bouton "Portail RH" (accès sécurisé à l'espace administrateur)
+   - Menu hamburger sur mobile avec les mêmes éléments
+
+
+2. SECTION HERO (bannière principale)
+   - Titre principal : "Spécialiste Recrutement Commercial & Marketing"
+   - Sous-titre accrocheur : "Recrutez Malin. Gagnez le Marché."
+   - Description courte du positionnement de 9BOX
+   - Bouton "Nous Contacter" (lien vers la section contact)
+   - Bouton "Déposer une offre" (ouvre le formulaire client)
+   - Photo illustrative de recrutement en arrière-plan partiel
+
+
+3. BARRE DE STATISTIQUES
+   - 4 indicateurs clés mis en avant :
+     · 100% — Spécialisation Commercial & Marketing
+     · IA — Outils d'Évaluation
+     · 360° — Accompagnement
+     · Garantie — Résultat
+
+
+4. SECTION "NOTRE APPROCHE"
+   - 4 cartes illustrant les piliers de la méthode 9BOX :
+     · Expertise Sectorielle
+     · Outils d'Évaluation IA
+     · Partenaire Bout en Bout
+     · Garantie Résultat
+   - Chaque carte dispose d'une icône, d'un titre et d'un texte explicatif
+   - Animation de survol (la carte se soulève)
+
+
+5. SECTION "NOTRE PROCESSUS"
+   - Photo illustrative à gauche
+   - 5 étapes numérotées à droite :
+     · 01 — Compréhension de votre Besoin
+     · 02 — Recherche des Profils d'Exception
+     · 03 — Présélection des Candidats
+     · 04 — Préparation de vos Entretiens
+     · 05 — Tests & Contrôle de Références
+   - Chaque étape a un numéro, un titre et une description courte
+
+
+6. SECTION "POSTES OUVERTS"
+   Deux états possibles :
+
+   a) Aucune offre publiée :
+      - Message "Aucune offre publiée pour le moment"
+      - Texte d'invitation à déposer une candidature spontanée
+      - Bouton "Candidature spontanée" (ouvre le formulaire de candidature)
+      - Bouton "Nous contacter" (lien vers la section contact)
+
+   b) Offres disponibles :
+      - Grille de cartes "À la une" (postes marqués comme featured) :
+        · Initiale du département
+        · Badge "⭐ À la une"
+        · Titre du poste
+        · Département
+        · Tags localisation et type de contrat
+        · Extrait de la description (2 lignes max)
+        · Salaire indicatif
+        · Bouton "Détail" (ouvre la fiche complète)
+      - Liste de tous les postes disponibles :
+        · Titre, type de contrat, badge "À la une" si applicable
+        · Localisation, salaire
+        · Bouton "Postuler" (ouvre le formulaire de candidature)
+
+
+7. SECTION "POURQUOI NOUS CHOISIR"
+   - 3 cartes de valeur :
+     · Expertise Commercial & Marketing
+     · Outils d'Évaluation Avancés
+     · Partenaire de Bout en Bout
+   - Bloc "Garantie Résultat" sur fond marine :
+     · Texte de présentation de la garantie
+     · Encadré "Garantie de Remplacement" avec icône bouclier
+     · Photo illustrative
+
+
+8. SECTION "NOS DOMAINES D'INTERVENTION"
+   - Grille de 12 métiers couverts :
+     Direction Commerciale, Key Account Manager, Chef de Secteur,
+     Trade Marketing, Chef de Produit, Category Manager, Directeur
+     Marketing, Brand Manager, Force de Vente, Business Developer,
+     Revenue Management, Sales Manager
+   - Chaque métier : icône + intitulé
+   - Animation au survol (fond marine, texte blanc)
+
+
+9. SECTION "NOS CONSULTANTS"
+   - 2 cartes consultant :
+     · Eyad SOBH MANSOUR — Managing Partner — 30+ ans Agroalimentaire
+     · Hassan SEFFAR — Senior HR Consultant — 20+ ans RH Multinationales
+   - Chaque carte : avatar, nom, titre, expérience, biographie, points
+     forts, numéro de téléphone cliquable
+
+
+10. SECTION "CONTACTEZ-NOUS"
+    - Bloc sur fond dégradé marine/teal
+    - Adresse email cliquable : contact@9box.ma
+    - 2 numéros de téléphone
+
+
+11. SECTION "DEMANDE D'INFORMATION"
+    - Formulaire de contact avec 4 champs :
+      · Nom complet (obligatoire)
+      · Email (obligatoire)
+      · Téléphone
+      · Message / détails de la demande (obligatoire)
+    - Bouton "Envoyer la demande"
+    - Message de confirmation après envoi
+    - Les messages sont sauvegardés dans le portail RH
+
+
+12. PIED DE PAGE
+    - Texte copyright 9BOX 2025
+
+
+────────────────────────────────────────────────────────────────────────────────
+MODALES & FORMULAIRES DU SITE PUBLIC
+────────────────────────────────────────────────────────────────────────────────
+
+MODALE "BESOIN DE TALENTS ?"
+   - Accessible depuis le bouton de la navbar et le bouton "Déposer une offre"
+   - Formulaire pour les entreprises cherchant à recruter :
+     · Nom complet (obligatoire)
+     · Email (obligatoire)
+     · Téléphone
+     · Intitulé du poste recherché (obligatoire)
+     · Description du profil (obligatoire)
+     · Détails supplémentaires (localisation, contrat, salaire indicatif)
+   - Bouton "Envoyer la demande"
+   - Message de confirmation : les consultants répondent sous 24h
+   - La demande est sauvegardée automatiquement dans le portail RH
+
+
+MODALE "FICHE DE POSTE"
+   - Ouvre la fiche détaillée d'une offre d'emploi :
+     · Badges : type de contrat, "À la une"
+     · Titre et département
+     · Bouton de fermeture
+   - Corps de la fiche :
+     · Description complète du poste
+     · Bloc Rémunération avec montant
+     · Bloc Localisation
+     · Liste "Profil recherché" avec coches vertes
+     · Badges "Avantages"
+     · Date de publication
+   - Bouton "Fermer"
+   - Bouton "Postuler" (désactivé si le poste est fermé)
+
+
+FORMULAIRE DE CANDIDATURE
+   - Ouvre quand un candidat clique "Postuler" sur un poste
+   - En-tête avec le nom du poste pré-rempli
+   - Champs du formulaire :
+     · Nom complet (obligatoire)
+     · Email (obligatoire)
+     · Téléphone
+     · Poste souhaité (pré-rempli automatiquement)
+     · Lettre de motivation
+   - Zone d'upload de CV (PDF uniquement) :
+     · Glisser-déposer ou cliquer pour sélectionner
+     · Affichage du nom et poids du fichier après sélection
+   - EXTRACTION AUTOMATIQUE : dès que le PDF est uploadé, l'email et le
+     numéro de téléphone sont extraits et remplis automatiquement dans les
+     champs correspondants avec un badge "✨ extrait du CV"
+   - États du formulaire :
+     · Formulaire (saisie)
+     · Chargement avec message de progression (lecture PDF, enregistrement)
+     · Succès avec message de confirmation personnalisé
+   - La candidature est enregistrée dans la base de données du portail RH
+
+
+────────────────────────────────────────────────────────────────────────────────
+PARTIE 2 — PORTAIL RH / ATS (accès sécurisé, consultants uniquement)
+────────────────────────────────────────────────────────────────────────────────
+
+ÉCRAN DE CONNEXION (PIN GATE)
+   - S'affiche à chaque ouverture du portail (session par onglet)
+   - Logo 9BOX centré
+   - Sélecteur du consultant connecté :
+     · Eyad SOBH MANSOUR
+     · Hassan SEFFAR
+     · Autre consultant
+   - Champ PIN (masqué, minimum 4 caractères)
+   - Bouton "Accéder au Portail"
+   - Message d'erreur si PIN incorrect
+   - PIN par défaut : 9BOX2025
+
+
+INTERFACE PRINCIPALE DU PORTAIL
+   Structure en deux colonnes :
+   - Barre latérale gauche (menu de navigation)
+   - Zone de contenu principale à droite
+
+
+BARRE LATÉRALE (SIDEBAR)
+   - Logo 9BOX ATS en haut
+   - Menu de navigation avec 6 onglets
+   - Compteurs en temps réel :
+     · CVs en base
+     · Campagnes
+     · Candidats
+     · Recrutés
+   - Section utilisateur en bas :
+     · Indicateur vert "connecté" avec nom du consultant
+     · Bouton "Changer le PIN" (ouvre une modale)
+     · Bouton "Retour au site"
+     · Bouton "Déconnexion" (rouge)
+
+
+────────────────────────────────────────────────────────────────────────────────
+ONGLETS DU PORTAIL RH
+────────────────────────────────────────────────────────────────────────────────
+
+ONGLET 1 — ⚡ NOUVELLE CAMPAGNE (classement IA des CVs)
+   Objectif : lancer une analyse automatisée des CVs pour un poste donné.
+
+   Étape 0 — Partir d'un poste existant (optionnel) :
+   - Sélecteur de poste parmi tous les postes créés
+   - Quand un poste est sélectionné :
+     · Nombre de candidatures directes (ayant postulé à ce poste)
+     · Liste des campagnes passées au titre similaire avec pourcentage de
+       similarité et nombre de CVs récupérables
+     · Bouton "⚡ Auto-sélectionner X CVs" qui sélectionne automatiquement
+       tous les CVs pertinents (directs + similaires)
+
+   Étape 1 — Définition du poste :
+   - Champ "Intitulé" (pré-rempli si poste sélectionné)
+   - Zone de texte "Description complète" (pré-remplie si poste sélectionné)
+
+   Étape 2 — Workflow de recrutement :
+   - Section dépliable/repliable
+   - Constructeur de workflow par étapes (nommées et colorées) :
+     · Réordonner par glisser-déposer
+     · Renommer chaque étape
+     · Changer la couleur de chaque étape
+     · Ajouter / supprimer des étapes
+   - Workflow par défaut : CV Reçu → Présélectionné → Entretien →
+     Offre Envoyée → Recruté → Refusé
+
+   Étape 3 — Sélection des CVs :
+   - Métriques : CVs en base, sélectionnés, étapes workflow, analysables
+   - Filtres : Tous / Formulaire en ligne / Upload manuel
+   - Barre de recherche (nom, poste, email, fichier)
+   - Bouton d'import manuel de PDFs supplémentaires
+   - Liste des CVs avec :
+     · Case à cocher de sélection
+     · Avatar avec initiale
+     · Nom, source (formulaire/upload), nombre de campagnes
+     · Poste, email, nom de fichier
+     · Indicateur "✓ Texte" ou "⚠ Scanné" (lisibilité du PDF)
+     · Date de soumission
+   - Bouton "Tout sélectionner / désélectionner"
+   - Résumé de sélection (nombre de CVs, nombre analysables)
+
+   Bouton de lancement :
+   - "🚀 Lancer — X CV(s) · Y étapes"
+   - Indicateur de progression pendant le classement
+   - Redirige automatiquement vers le Pipeline après lancement
+
+
+ONGLET 2 — 🏢 POSTES PUBLIÉS (gestion des offres d'emploi)
+   Objectif : créer et gérer les offres visibles sur la page d'accueil.
+
+   Vue principale :
+   - 3 métriques : Total postes, Publiés, Brouillons
+   - Bouton "Créer un Poste"
+   - Liste de tous les postes avec :
+     · Titre, badges (publié/brouillon, à la une, type de contrat)
+     · Département, localisation, salaire, date de création
+     · Aperçu de la description (2 lignes)
+     · Bouton Publier / Dépublier (bascule l'affichage sur le site)
+     · Bouton Modifier
+     · Bouton Supprimer
+
+   Formulaire de création / modification d'un poste :
+   - Intitulé du poste (obligatoire)
+   - Département
+   - Localisation
+   - Type de contrat (CDI / CDD / Freelance / Télétravail)
+   - Salaire indicatif
+   - Description complète (obligatoire)
+   - Compétences / exigences (liste dynamique, ajouter/supprimer)
+   - Avantages (liste dynamique, ajouter/supprimer)
+   - Case "Publier sur le site" (rend le poste visible sur l'accueil)
+   - Case "À la une" (met le poste en avant dans la grille featured)
+   - Boutons Annuler / Créer (ou Enregistrer si modification)
+
+
+ONGLET 3 — 👥 CANDIDATS DB (base de données des CVs)
+   Objectif : consulter, rechercher et gérer l'ensemble des CVs reçus.
+
+   Métriques :
+   - Total CVs, Formulaire en ligne, Upload manuel, CVs illisibles (PDF
+     scanné sans texte extractible)
+
+   Barre de recherche : nom, poste, email, fichier
+
+   Liste des candidatures :
+   - Avatar avec initiale
+   - Nom, badge source, badge "PDF scanné" si applicable, badge campagnes
+   - Poste souhaité, email, téléphone
+   - Extrait de la lettre de motivation
+   - Nom du fichier et date/heure de soumission
+   - Bouton "Voir CV" (ouvre la visionneuse PDF intégrée)
+   - Bouton "Télécharger" (télécharge le PDF)
+   - Bouton "Supprimer"
+
+   Visionneuse PDF intégrée :
+   - S'affiche en colonne droite au clic sur "Voir CV"
+   - En-tête avec nom du fichier et bouton de fermeture
+   - Rendu PDF dans la page (sans ouvrir un nouvel onglet)
+
+
+ONGLET 4 — 📋 PIPELINE (suivi des candidats par campagne)
+   Objectif : gérer l'avancement des candidats dans le processus de
+   recrutement, campagne par campagne.
+
+   Métriques :
+   - Nombre affiché, étape active, score moyen, meilleur score
+
+   Sélecteur de campagne :
+   - Bouton "Toutes" avec compteur global
+   - Un bouton par campagne avec :
+     · Bouton de modification du workflow (icône engrenage)
+     · Bouton de suppression de la campagne
+
+   Bande de workflow :
+   - Affiche les étapes colorées de la campagne sélectionnée
+
+   Filtres par étape :
+   - Bouton "Tous" + un bouton par étape avec compteur
+
+   Liste des candidats :
+   - Badge de rang (or #1, argent #2, bronze #3, violet pour les suivants)
+   - Nom, badge étape actuelle (couleur du workflow), nom de campagne
+   - Fichier, email, téléphone
+   - Barre de score avec pourcentage et label (Faible/Correct/Bon/Excellent)
+   - Bouton "Voir CV" (visionneuse intégrée)
+   - Sélecteur de changement d'étape (déroulant)
+   - Champ de notes libres (sauvegarde automatique à la sortie du champ)
+
+   Éditeur de workflow inline :
+   - S'affiche en haut de la liste si un engrenage est cliqué
+   - Permet de modifier les étapes d'une campagne existante
+
+   Export CSV :
+   - Bouton en haut à droite
+   - Exporte : campagne, fichier, nom, email, téléphone, score, rang,
+     statut, notes pour tous les candidats affichés
+
+   Basculement visionneuse PDF :
+   - Bouton pour afficher/masquer la colonne PDF à droite
+
+
+ONGLET 5 — 📊 ANALYTICS (statistiques globales)
+   Objectif : vue d'ensemble de toute l'activité de recrutement.
+
+   Métriques globales :
+   - CVs en base, Campagnes lancées, Candidats classés, Recrutés
+
+   Graphique "Répartition par étape" :
+   - Barres de progression colorées par étape
+   - Compteur par étape (toutes campagnes confondues)
+
+   Graphique "Score moyen par campagne" :
+   - Une barre par campagne avec son workflow affiché
+   - Score moyen coloré (rouge/orange/bleu/vert selon niveau)
+
+   Tableau récapitulatif des campagnes :
+   - Par campagne : titre, date de création, nombre d'étapes
+   - Workflow complet affiché
+   - Nombre de candidats, nombre recrutés, score moyen
+
+
+ONGLET 6 — 📬 MESSAGES (boîte de réception des contacts)
+   Objectif : centraliser toutes les demandes reçues depuis le site.
+
+   Métriques :
+   - Total messages, Non lus (en rouge si > 0), Demandes talents
+
+   Filtres :
+   - Tous / 💬 Info / 💼 Talents
+
+   Liste des messages :
+   - Barre latérale bleue si non lu, indicateur point bleu
+   - Avatar avec initiale du nom
+   - Nom, point non-lu, badge type (💬 Info ou 💼 Besoin talents)
+   - Intitulé du poste si demande talents
+   - Email et téléphone
+   - Aperçu du message (1 ligne)
+   - Date et heure de réception
+   - Bouton supprimer
+
+   Détail expandable (au clic sur un message) :
+   - Grille de données : nom, email, téléphone, date
+   - Poste recherché (si demande talents)
+   - Message complet dans un encadré
+   - Détails supplémentaires si renseignés
+   - Bouton "Répondre par email" (ouvre le client mail avec sujet pré-rempli)
+   - Bouton "Supprimer"
+   - Le message passe en "lu" automatiquement à l'ouverture
+
+
+────────────────────────────────────────────────────────────────────────────────
+MODALE CHANGEMENT DE PIN
+────────────────────────────────────────────────────────────────────────────────
+
+   Accessible depuis la sidebar du portail.
+   - Champ PIN actuel
+   - Champ Nouveau PIN
+   - Champ Confirmer le nouveau PIN
+   - Validation : minimum 4 caractères, les deux nouveaux PINs doivent
+     correspondre, le PIN actuel doit être correct
+   - Message de confirmation "PIN mis à jour avec succès !" après changement
+   - Le nouveau PIN est actif immédiatement pour la prochaine connexion
+
+
+────────────────────────────────────────────────────────────────────────────────
+RESPONSIVE & ACCESSIBILITÉ
+────────────────────────────────────────────────────────────────────────────────
+
+   Le site public s'adapte aux tailles d'écran suivantes :
+   - Ordinateur (large) : toutes les grilles en pleine largeur
+   - Tablette : grilles réduites à 2 colonnes, hero en colonne unique
+   - Mobile : affichage en colonne unique, menu hamburger, sections
+     réduites
+
+   Le portail RH est optimisé pour une utilisation sur ordinateur.
+
+
+────────────────────────────────────────────────────────────────────────────────
+PERSISTANCE DES DONNÉES
+────────────────────────────────────────────────────────────────────────────────
+
+   Toutes les données sont stockées localement dans le navigateur :
+   - Postes créés et publiés
+   - CVs des candidats (y compris les fichiers PDF)
+   - Candidatures et résultats de classement
+   - Messages de contact
+   - Paramètre PIN (haché, non lisible)
+
+   La session de connexion au portail est valable le temps de l'onglet
+   ouvert et se réinitialise à la fermeture.
+
+
+────────────────────────────────────────────────────────────────────────────────
+DÉPLOIEMENT
+────────────────────────────────────────────────────────────────────────────────
+
+   Site en ligne : https://9box.ma
+   Hébergeur : Netlify
+   Mise à jour : déploiement continu depuis le dossier du projet
+
+
+================================================================================
+Fin du document — 9BOX Platform Description
+================================================================================
